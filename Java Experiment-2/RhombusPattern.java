@@ -1,0 +1,27 @@
+import java.util.Scanner;
+
+public class RhombusPattern {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        char repeat;
+
+        do {
+            System.out.print("Enter number of rows for rhombus: ");
+            int rows = sc.nextInt();
+            char ch = '*';
+
+            for (int i = 1; i <= rows; i++) {
+                for (int j = 1; j <= rows - i; j++) {
+                    System.out.print(" ");
+                }
+                for (int k = 1; k <= rows; k++) {
+                    System.out.print(ch);
+                }
+                System.out.println();
+            }
+
+            System.out.print("Try again? (Press 'N' to exit): ");
+            repeat = sc.next().charAt(0);
+        } while (repeat != 'N' && repeat != 'n');
+    }
+}
